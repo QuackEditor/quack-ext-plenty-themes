@@ -2,7 +2,7 @@
   "$schema": "./.quack/manifest.schema.json",
   "id": "quack.plenty-themes",
   "name": "Plenty Themes",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "354 light and dark themes for Quack, with matching colors for syntax, search and Git.",
   "author": "QuackEditor",
   "license": "MIT",
