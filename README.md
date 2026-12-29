@@ -7,6 +7,8 @@
 1. In Quack 0.41.0 or later, open **Settings → Extensions**, search for **Plenty Themes** and install it.
 2. Open **Appearance → Installed themes** and choose a palette. Use **Page Up** and **Page Down** to move through the list.
 
+![The installed theme picker in Quack](assets/picker-2x.png)
+
 Installation leaves your current colors in place. The pack runs no code and asks for no permissions.
 
 ![Night Owl in Quack](assets/night-owl-2x.png)
