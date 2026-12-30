@@ -170,7 +170,8 @@ def main(folder):
     sources = json.loads((folder / "themes/_all.json").read_text())
     themes = {}
     credits = ["# Theme credits", "", "Display names, original names and credits from [Plenty Themes](https://github.com/stagas/plenty-themes).",
-               "A dash means the source lists no individual credit.", "",
+               "A dash means the source lists no individual credit.",
+               "Themes without an original name were made for Quack.", "",
                "| Quack | Original | Credits |", "| --- | --- | --- |"]
     for slug, source in zip(names, sources, strict=True):
         if source != json.loads((folder / "themes" / f"{slug}.json").read_text()):
@@ -183,6 +184,13 @@ def main(folder):
         authors = source.get("meta", {}).get("credits") or []
         links = ", ".join(f"[{c['name']}]({c['link']})" for c in authors)
         credits.append(f"| {themes[key]['name']} | {source['name']} | {links or '—'} |")
+
+    # These palettes are written for Quack. They need no conversion.
+    for key, theme in json.loads((ROOT / "tools/retro_themes.json").read_text()).items():
+        if key in themes:
+            raise ValueError(f"duplicate key: {key}")
+        themes[key] = theme
+        credits.append(f"| {theme['name']} | — | [go-while](https://github.com/go-while) |")
 
     if len({theme["name"].casefold() for theme in themes.values()}) != len(themes):
         raise ValueError("two themes have the same display name")

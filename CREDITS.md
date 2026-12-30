@@ -2,6 +2,7 @@
 
 Display names, original names and credits from [Plenty Themes](https://github.com/stagas/plenty-themes).
 A dash means the source lists no individual credit.
+Themes without an original name were made for Quack.
 
 | Quack | Original | Credits |
 | --- | --- | --- |
@@ -359,3 +360,27 @@ A dash means the source lists no individual credit.
 | Wryan | Wryan | [baskerville](https://github.com/baskerville/iTerm-2-Color-Themes) |
 | Wzoreck | Wzoreck | — |
 | Zenburn | Zenburn | [Zenburn](http://sunaku.github.io/zenburn-terminal-color-scheme.html) |
+| xterm | — | [go-while](https://github.com/go-while) |
+| xterm Dark | — | [go-while](https://github.com/go-while) |
+| rxvt | — | [go-while](https://github.com/go-while) |
+| VGA | — | [go-while](https://github.com/go-while) |
+| Borland (Retro) | — | [go-while](https://github.com/go-while) |
+| Motif | — | [go-while](https://github.com/go-while) |
+| Motif Dark | — | [go-while](https://github.com/go-while) |
+| CDE | — | [go-while](https://github.com/go-while) |
+| CDE Dark | — | [go-while](https://github.com/go-while) |
+| Solaris | — | [go-while](https://github.com/go-while) |
+| Commodore 64 (Retro) | — | [go-while](https://github.com/go-while) |
+| IBM 3270 (Retro) | — | [go-while](https://github.com/go-while) |
+| IBM 3270 (Retro High Contrast) | — | [go-while](https://github.com/go-while) |
+| Monochrome Amber (Retro) | — | [go-while](https://github.com/go-while) |
+| Monochrome Green (Retro) | — | [go-while](https://github.com/go-while) |
+| Monochrome Cyan (Retro) | — | [go-while](https://github.com/go-while) |
+| Monochrome Red (Retro) | — | [go-while](https://github.com/go-while) |
+| Monochrome White (Retro) | — | [go-while](https://github.com/go-while) |
+| Monochrome Yellow (Retro) | — | [go-while](https://github.com/go-while) |
+| Man Page (Retro) | — | [go-while](https://github.com/go-while) |
+| Homebrew (Retro) | — | [go-while](https://github.com/go-while) |
+| PowerShell (Retro) | — | [go-while](https://github.com/go-while) |
+| Tango Dark | — | [go-while](https://github.com/go-while) |
+| Tango Light | — | [go-while](https://github.com/go-while) |

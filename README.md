@@ -1,6 +1,6 @@
 # Plenty Themes
 
-354 themes for [Quack](https://quackeditor.com/), including 304 dark themes and 50 light ones. Try **Night Owl** for deep blue, **Gruvbox Light** for warm paper or **Rosé Pine** for softer contrasts.
+378 themes for [Quack](https://quackeditor.com/), including 322 dark themes and 56 light ones. Try **Night Owl** for deep blue, **Gruvbox Light** for warm paper, **Rosé Pine** for softer contrasts or **xterm**, **Motif** and **CDE** for old Unix desktops.
 
 ## Choose a theme
 
@@ -15,7 +15,9 @@ Installation leaves your current colors in place. The pack runs no code and asks
 
 ## About the colors
 
-Each theme keeps its original editor background. The port maps the terminal colors to Quack’s syntax, sidebar, tabs, selections, search highlights and Git markers. It adjusts text and accents where they would be hard to read.
+Each converted theme keeps its original editor background. The port maps the terminal colors to Quack’s syntax, sidebar, tabs, selections, search highlights and Git markers. It adjusts text and accents where they would be hard to read.
+
+The 24 retro themes were made for Quack and live in [tools/retro_themes.json](tools/retro_themes.json). They cover classic terminals, home computers and Unix desktops. Where the collection already has a theme of that name, the new one has **Retro** in its name and the other stays as it was.
 
 [All themes and credits](CREDITS.md) lists the original names and authors from [stagas/plenty-themes](https://github.com/stagas/plenty-themes/tree/bda14ceaf198ddb2ef43a55f6eed07456da4a0b5). Thanks to the creators of the palettes and the contributors to the original collection.
 
